@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: "EbiseLutica/lutica.net"
+  repo: "EbiseLutica/lutic.at"
   branch: master
   base_url: https://lutic.at
   auth_endpoint: auth
